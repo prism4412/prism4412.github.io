@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成熟美女_优雅气质女性图鉴_成熟女性生活美学</title>
+<meta name="description" content="成熟美女专属图鉴平台，汇聚优雅气质女性人物故事、成熟女性穿搭风格与生活方式美学，呈现从容自信的成熟之美。">
+<meta name="keywords" content="成熟美女,优雅气质女性,成熟女性生活美学">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#8c4a5e;
+  --brand-dark:#6b3349;
+  --brand-soft:#f4e6ea;
+  --accent:#c9973f;
+  --ink:#241f26;
+  --muted:#6e6672;
+  --bg:#fbf7f8;
+  --card:#ffffff;
+  --line:#e8dbdf;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(108,51,73,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.section{padding:4.5rem 0}
+.section-head{text-align:center;margin-bottom:2.6rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:.04em}
+.section-head h2::after{content:"";display:block;width:56px;height:3px;background:var(--accent);margin:.9rem auto 0;border-radius:3px}
+.section-head p{color:var(--muted);margin-top:.7rem;font-size:.95rem}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.logo{font-size:1.3rem;font-weight:700;color:var(--brand-dark);letter-spacing:.06em;display:flex;align-items:center;gap:.5rem}
+.logo span{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.nav-links{display:flex;gap:1.6rem;font-size:.95rem}
+.nav-links a{position:relative;padding:.2rem 0;color:#3a333c;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--brand);transition:width .25s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.2rem;color:var(--brand-dark);cursor:pointer}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#f7eaee 0%,#fdf9f5 55%,#f2e9f0 100%);
+  padding:5rem 0 4.5rem;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,151,63,.20),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.35;letter-spacing:.03em;color:var(--brand-dark)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin-top:1.3rem;color:#4a4350;font-size:1.02rem;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.tag{background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.82rem;padding:.3rem .8rem;border-radius:999px}
+.hero-actions{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{display:inline-block;padding:.75rem 1.7rem;border-radius:999px;font-size:.95rem;font-weight:600;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(140,74,94,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border:1.5px solid var(--brand);color:var(--brand-dark)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-18px;bottom:26px;background:#fff;border-radius:14px;padding:.8rem 1.1rem;
+  box-shadow:var(--shadow);font-size:.82rem;color:var(--brand-dark);border-left:4px solid var(--accent);
+}
+
+/* stats */
+.stats{background:var(--brand-dark);color:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2.4rem 0;text-align:center}
+.stats-grid strong{display:block;font-size:1.7rem;color:#f3d9a9;letter-spacing:.05em}
+.stats-grid span{font-size:.85rem;opacity:.85}
+
+/* figures */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:2.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1.1rem;font-size:.86rem;
+  cursor:pointer;color:#4a4350;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(36,31,38,.06);
+  transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.08rem;color:var(--brand-dark)}
+.card-body .meta{font-size:.78rem;color:var(--accent);letter-spacing:.08em;margin:.35rem 0 .6rem}
+.card-body p{font-size:.9rem;color:var(--muted);flex:1}
+.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;padding-top:.85rem;border-top:1px solid var(--line)}
+.like-btn{background:none;border:none;font-size:.85rem;color:var(--muted);cursor:pointer;display:flex;align-items:center;gap:.3rem;transition:color .2s}
+.like-btn:hover{color:var(--brand)}
+.like-btn.liked{color:var(--brand);font-weight:600}
+.fav-btn{background:none;border:1px solid var(--line);border-radius:999px;font-size:.78rem;padding:.2rem .7rem;cursor:pointer;color:var(--muted);transition:all .2s}
+.fav-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+
+/* story / editorial split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-dark);margin-bottom:1rem}
+.split p{color:#4a4350;margin-bottom:.9rem;font-size:.96rem}
+.checklist{margin-top:1rem}
+.checklist li{padding-left:1.7rem;position:relative;margin-bottom:.6rem;font-size:.93rem;color:#3f3847}
+.checklist li::before{content:"✦";position:absolute;left:0;color:var(--accent)}
+
+/* article list */
+.article-list{background:#fff;border-radius:var(--radius);box-shadow:0 4px 16px rgba(36,31,38,.05);overflow:hidden}
+.article-item{display:grid;grid-template-columns:150px 1fr;gap:1.3rem;padding:1.3rem;border-bottom:1px solid var(--line);align-items:center}
+.article-item:last-child{border-bottom:none}
+.article-item img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.article-item h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.35rem}
+.article-item p{font-size:.86rem;color:var(--muted)}
+.article-item .date{font-size:.75rem;color:var(--accent);letter-spacing:.06em}
+.article-item:hover h3{color:var(--brand)}
+
+/* search section */
+.search-box{max-width:520px;margin:0 auto 1.8rem;display:flex;gap:.6rem}
+.search-box input{
+  flex:1;padding:.7rem 1.1rem;border-radius:999px;border:1px solid var(--line);font-size:.92rem;outline:none;
+  background:#fff;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(140,74,94,.12)}
+.search-feedback{text-align:center;font-size:.85rem;color:var(--brand);min-height:1.5em;margin-bottom:1rem}
+.hidden{display:none!important}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.1rem 1.3rem;font-size:.98rem;font-weight:600;
+  color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem;color:var(--muted);font-size:.9rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.1rem}
+
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.quote{background:var(--brand-soft);border-radius:var(--radius);padding:1.8rem 1.5rem;position:relative;color:#4a3540;font-size:.95rem}
+.quote::before{content:"“";font-size:3rem;color:var(--accent);opacity:.5;position:absolute;top:.2rem;left:.9rem;font-family:Georgia,serif}
+.quote p{padding-top:1.2rem}
+.quote cite{display:block;margin-top:1rem;font-style:normal;font-size:.82rem;color:var(--brand-dark);font-weight:600}
+
+/* footer */
+footer{background:#2d2430;color:#cfc6d2;padding:3rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.4rem}
+.foot-grid h4{color:#f3d9a9;font-size:1rem;margin-bottom:1rem;letter-spacing:.06em}
+.foot-grid p{font-size:.86rem;line-height:1.9}
+.foot-grid li{margin-bottom:.5rem}
+.foot-grid a{transition:color .2s}
+.foot-grid a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.4rem;padding-top:1.3rem;text-align:center;font-size:.78rem;opacity:.7}
+.copy-btn{background:none;border:1px solid rgba(255,255,255,.25);color:#f3d9a9;border-radius:999px;padding:.2rem .8rem;cursor:pointer;font-size:.78rem;margin-top:.6rem}
+.copy-btn:hover{background:rgba(255,255,255,.08)}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;
+  padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:100;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.3rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+  box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:460px;margin:0 auto}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .quote-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:0;
+    border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:420px}
+  .nav-links a{padding:1rem 1.4rem;border-bottom:1px solid var(--line);width:100%;display:block}
+  .menu-btn{display:block}
+  .card-grid{grid-template-columns:1fr}
+  .article-item{grid-template-columns:100px 1fr;gap:.9rem}
+  .section{padding:3.2rem 0}
+  .hero{padding:3.2rem 0 3rem}
+  .hero-badge{left:8px;bottom:12px;font-size:.75rem}
+  .stats-grid strong{font-size:1.35rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="成熟美女首页"><span></span>成熟美女</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#figures">气质人物</a></li>
+        <li><a href="#style">风格解析</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#insight">美学观点</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>成熟美女，是<em>岁月沉淀</em>后的从容与光芒</h1>
+        <p class="lead">成熟美女从不只关乎年龄，更是一种由内而外的气度。这里记录优雅气质女性的人物图谱、穿搭语言与生活方式，让每一份沉稳、自信与温柔都被看见，被认真欣赏。</p>
+        <div class="hero-tags">
+          <span class="tag">优雅气质女性</span>
+          <span class="tag">成熟女性生活美学</span>
+          <span class="tag">从容穿搭</span>
+          <span class="tag">人物故事</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#figures">浏览气质人物</a>
+          <a class="btn btn-ghost" href="#style">了解风格解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=760&q=70" alt="成熟美女优雅从容的气质人物肖像" loading="eager" width="760" height="950">
+        <figcaption class="hero-badge">每一岁，都是恰到好处的美</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="平台数据">
+    <div class="wrap stats-grid">
+      <div><strong>320+</strong><span>人物档案收录</span></div>
+      <div><strong>86</strong><span>风格解析专题</span></div>
+      <div><strong>12万</strong><span>读者共同关注</span></div>
+      <div><strong>9年</strong><span>美学内容沉淀</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="figures">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>气质人物图谱</h2>
+        <p>以成熟美女为线索，梳理不同气质类型的人物样本，找到属于你的那一份共鸣</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="人物类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="gentle">温婉型</button>
+        <button class="chip" data-filter="sharp">利落型</button>
+        <button class="chip" data-filter="art">文艺型</button>
+        <button class="chip" data-filter="noble">贵气型</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="gentle">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=640&q=70" alt="温婉型成熟美女淡然微笑的生活照" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <div class="meta">温婉型 · 人物档案</div>
+            <h3>林知瑜：把温柔练成一种力量</h3>
+            <p>她的成熟美女气质来自慢下来的说话节奏与稳定的情绪，眉眼柔和，却能在关键时刻给出最坚定的判断。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span>♡</span><span class="num">128</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="sharp">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=640&q=70" alt="利落型成熟美女职场西装造型" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <div class="meta">利落型 · 人物档案</div>
+            <h3>周予宁：一件西装的十年</h3>
+            <p>她相信成熟美女的锋芒不必外露，剪裁利落的西装与克制的配饰，就是她最清晰的自我介绍。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span>♡</span><span class="num">214</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="art">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=640&q=70" alt="文艺型成熟美女倚窗阅读的侧影" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <div class="meta">文艺型 · 人物档案</div>
+            <h3>苏昀：书页翻动间的从容</h3>
+            <p>她说成熟美女的底色是读过很多书之后的安静，那种笃定不需要被谁确认，自会散发出来。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span>♡</span><span class="num">96</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="noble">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=640&q=70" alt="贵气型成熟美女优雅晚装造型" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <div class="meta">贵气型 · 人物档案</div>
+            <h3>沈韵之：得体是一种礼貌</h3>
+            <p>她把贵气理解为恰到好处，成熟美女的体面从不是堆砌，而是对场合、对自己都足够尊重。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span>♡</span><span class="num">173</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="gentle">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=640&q=70" alt="温婉型成熟美女柔和气质日常写真" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <div class="meta">温婉型 · 人物档案</div>
+            <h3>何澄：把家过成一首短诗</h3>
+            <p>在她身上，成熟美女是一种生活秩序：清晨的光、干净的桌布、温热的汤，都被她照料得妥帖。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span>♡</span><span class="num">88</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="sharp">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=640&q=70" alt="利落型成熟美女短发干练形象照" loading="lazy" width="640" height="480">
+          <div class="card-body">
+            <div class="meta">利落型 · 人物档案</div>
+            <h3>顾青禾：短发之后更自由</h3>
+            <p>她剪短头发那年三十四岁，从那天起明白成熟美女的关键词是松弛——不必讨好，也能被喜欢。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false"><span>♡</span><span class="num">241</span></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="style" style="background:#fff">
+    <div class="wrap split">
+      <div>
+        <h2>成熟美女的风格解析</h2>
+        <p>风格不是模仿，而是自我认知的外化。成熟女性生活美学的起点，往往是三个问题的答案：我想要表达什么，我在什么场合出现，我愿意为什么花钱。</p>
+        <p>成熟美女的穿搭逻辑，与年轻时有本质差异。面料优先于图案，剪裁优先于装饰，质感的重量感替代了叠加的层次。色彩上，我们更愿意讨论低饱和的雾玫瑰、燕麦灰、深墨绿如何与肤色相处。</p>
+        <ul class="checklist">
+          <li>以质感打底：真丝、羊毛、细支棉，让成熟美女的气场落地。</li>
+          <li>以留白取胜：少一件配饰，往往比多一件更有分量。</li>
+          <li>以仪态加分：站姿与步频，是最不会过时的着装。</li>
+          <li>以场景思考：通勤、宴请、独处，各有对应的一套语言。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=760&q=70" alt="成熟美女质感穿搭与优雅仪态展示" loading="lazy" width="760" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>人物故事与资讯</h2>
+        <p>关于成熟美女的真实观察、人物侧写与近期动态</p>
+      </div>
+      <div class="search-box">
+        <input type="search" id="storySearch" placeholder="搜索人物或关键词，如 穿搭、仪态、短发" aria-label="搜索人物故事">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-feedback" id="searchFeedback" aria-live="polite"></p>
+      <div class="article-list" id="storyList">
+        <article class="article-item" data-key="仪态 成长 职场">
+          <img src="https://images.unsplash.com/photo-1541823709867-1b206113eafd?auto=format&fit=crop&w=300&q=70" alt="成熟美女职场仪态观察配图" loading="lazy" width="300" height="225">
+          <div>
+            <div class="date">2026 / 11 / 18</div>
+            <h3>为什么成熟美女总让人感到安心</h3>
+            <p>从内敛的呼吸节奏到稳定的目光接触，成熟女性身上的安全感，其实是一整套可被观察的细节。</p>
+          </div>
+        </article>
+        <article class="article-item" data-key="穿搭 短发 职场">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=300&q=70" alt="成熟美女短发通勤穿搭配图" loading="lazy" width="300" height="225">
+          <div>
+            <div class="date">2026 / 11 / 06</div>
+            <h3>四十岁之后再谈短发：一场安静的自我确认</h3>
+            <p>短发不是减法，而是把注意力从发梢移回面部轮廓与眼神，这正是成熟美女的自信所在。</p>
+          </div>
+        </article>
+        <article class="article-item" data-key="生活 家居 日常">
+          <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=300&q=70" alt="成熟女性居家日常温和气色配图" loading="lazy" width="300" height="225">
+          <div>
+            <div class="date">2026 / 10 / 29</div>
+            <h3>一场关于早餐的仪式感：成熟女性生活美学样本</h3>
+            <p>在她家的厨房里，早餐不是任务，而是一天里第一段属于自己的时间，从容由此开始。</p>
+          </div>
+        </article>
+        <article class="article-item" data-key="穿搭 质感 宴请">
+          <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=300&q=70" alt="成熟美女宴请场合礼服造型配图" loading="lazy" width="300" height="225">
+          <div>
+            <div class="date">2026 / 10 / 12</div>
+            <h3>宴请场合的得体法则：少而准确的一件单品</h3>
+            <p>真正的贵气不靠声量，成熟美女在宴会中的存在感，往往来自一件恰到好处的耳饰。</p>
+          </div>
+        </article>
+        <article class="article-item" data-key="仪态 情绪 成长">
+          <img src="https://images.unsplash.com/photo-1573496799652-408c2ac9fe98?auto=format&fit=crop&w=300&q=70" alt="成熟美女平稳情绪与体态训练配图" loading="lazy" width="300" height="225">
+          <div>
+            <div class="date">2026 / 09 / 27</div>
+            <h3>把情绪养稳：成熟美女的隐形体态管理课</h3>
+            <p>肩颈、呼吸与语速，是三种可以被练习的情绪管理方式，也是成熟气质最日常的来源。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insight" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>成熟美学观点</h2>
+        <p>关于成熟美女与优雅气质女性的三种思考角度</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>成熟美女真正稀缺的不是容貌，而是稳定的状态。状态好的人，站在那里就已经在表达。</p>
+          <cite>—— 编辑部观察</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>优雅气质女性的共性，是懂得给生活留出空白：不把日程排满，也不把情绪用尽。</p>
+          <cite>—— 风格专栏</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>成熟女性生活美学的核心是取舍。知道什么适合自己，也坦然接受什么不属于自己。</p>
+          <cite>—— 人物访谈</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于成熟美女与成熟女性生活美学的常见疑问</p>
+      </div>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成熟美女的气质可以从后天培养吗？</button>
+          <div class="faq-a"><p>可以。气质由体态、语速、着装质感和情绪稳定度共同构成，这四项都能通过日常练习逐步改善。建议从每天十分钟的靠墙站立与放慢语速开始，通常六到八周就能被身边人察觉变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成熟女性如何挑选适合自己的主色调？</button>
+          <div class="faq-a"><p>先判断肤色冷暖，再决定底色。偏冷肤色适合雾玫、墨绿、藏青；偏暖肤色适合燕麦、砖红、驼色。成熟美女的配色建议控制在三色以内，用一件亮色配饰作为视觉重心即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">优雅气质女性的日常穿搭有哪些高效范本？</button>
+          <div class="faq-a"><p>三套足够应付多数场合：真丝衬衫配直筒长裤的通勤范本、针织连衣裙配风衣的日常范本、结构感外套配半裙的正式范本。三者共用同一组配色，就能互相组合出十余种搭配。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">忙碌的成熟女性如何维护生活美学？</button>
+          <div class="faq-a"><p>不要追求全面改造，而是设置一个固定的锚点：比如每周一次的花市、每天一顿安静的早餐。成熟女性生活美学的关键稳定性，而非数量。一个长期坚持的小习惯，胜过很多短暂的热情。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <h4>成熟美女</h4>
+      <p>专注优雅气质女性的人物图谱与成熟女性生活美学，用克制的审美记录从容自信的成熟之美。愿每一位读者都能在岁月里，活成自己喜欢的样子。</p>
+      <button class="copy-btn" id="copyBtn" type="button">复制本站链接</button>
+    </div>
+    <div>
+      <h4>内容导航</h4>
+      <ul>
+        <li><a href="#figures">气质人物图谱</a></li>
+        <li><a href="#style">成熟美女风格解析</a></li>
+        <li><a href="#stories">人物故事与资讯</a></li>
+        <li><a href="#insight">成熟美学观点</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关于我们</h4>
+      <ul>
+        <li>编辑理念：真实、克制、有温度</li>
+        <li>内容方向：人物 · 风格 · 生活</li>
+        <li>更新节奏：每周两篇人物侧写</li>
+        <li>合作邮箱：hello@example.com</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 成熟美女 · 优雅气质女性内容平台　保留所有权利</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.querySelector('span').textContent = liked ? '♥' : '♡';
+      numEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢喜欢' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.classList.toggle('hidden', !show);
+      });
+    });
+  });
+
+  // 搜索过滤
+  var searchInput = document.getElementById('storySearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var items = document.querySelectorAll('#storyList .article-item');
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      items.forEach(function(it){ it.classList.remove('hidden'); });
+      searchFeedback.textContent = '';
+      return;
+    }
+    var count = 0;
+    items.forEach(function(it){
+      var text = it.textContent + ' ' + (it.getAttribute('data-key') || '');
+      var hit = text.indexOf(q) !== -1;
+      it.classList.toggle('hidden', !hit);
+      if(hit) count++;
+    });
+    searchFeedback.textContent = count > 0 ? ('找到 ' + count + ' 篇相关人物故事') : '暂无匹配内容，可尝试「穿搭」「仪态」「短发」等关键词';
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(!searchInput.value.trim()) doSearch();
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "成熟美女",
+  "alternateName": "成熟美女·优雅气质女性内容平台",
+  "url": "https://example.com/",
+  "description": "成熟美女专属图鉴平台，汇聚优雅气质女性人物故事、成熟女性穿搭风格与生活方式美学，呈现从容自信的成熟之美。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "成熟美女",
+    "description": "专注优雅气质女性与成熟女性生活美学的内容平台"
+  },
+  "about": [
+    { "@type": "Thing", "name": "成熟美女" },
+    { "@type": "Thing", "name": "优雅气质女性" },
+    { "@type": "Thing", "name": "成熟女性生活美学" }
+  ]
+}
+</script>
+</body>
+</html>
